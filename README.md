@@ -69,16 +69,9 @@ The analysis confirms DGA-based malicious activity and possible Command & Contro
 ---
 
 ## 📸 Key Analysis Screenshots
-
-### 🔍 DNS Query Analysis
-![DNS](screenshots/dns_analysis.png)
-
-### 🌐 Endpoint Communication
-![Endpoints](screenshots/endpoints.png)
-
-### 🚨 DGA Suspicious Domain
-![DGA](screenshots/dga_domains.png)
-
+![DNS](Screenshots/dns_analysis.png)
+![Endpoints](Screenshots/endpoints.png)
+![DGA](Screenshots/dga_domains.png)
 ---
 
 ## 🚀 Author
